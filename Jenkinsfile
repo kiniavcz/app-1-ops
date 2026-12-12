@@ -8,7 +8,7 @@ pipeline {
         }
         stage('Cleanup') {
             steps {
-                CleanWs:
+                cleanWs:
             }
     }
 }
